@@ -4,10 +4,6 @@ Manuscript: Submitted to Proceedings of the National Academy of Sciences (PNAS)
 
 Repository: RPIBioinformatics / SLC35F2-modeling
 
-Institutional affiliations:
-Rutgers Robert Wood Johnson Medical School
-Rensselaer Polytechnic Institute – Center for Biotechnology and Interdisciplinary Studies
-
 ---------------------------------------------------------------------
 
 This repository contains structural models and supporting data
@@ -17,12 +13,11 @@ Guiding conformational state preferences of Solute Carrier Protein 35F2
 to discover differential state-specific functions with AlphaFold
 
 
-# SLC35F2 Modeling – AlphaFold-Guided Conformational Bias Design
 Dataset DOI: https://doi.org/10.xxxx/zenodo.xxxxxx
 
 This repository contains structural models and supporting data associated with the manuscript:
 
-Guiding conformational state preferences of Solute Carrier Protein 35F2
+#Guiding conformational state preferences of Solute Carrier Protein 35F2
 to discover differential state-specific functions with AlphaFold
 
 
