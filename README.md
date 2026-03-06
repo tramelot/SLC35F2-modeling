@@ -17,7 +17,7 @@ Dataset DOI: https://doi.org/10.xxxx/zenodo.xxxxxx
 
 This repository contains structural models and supporting data associated with the manuscript:
 
-#Guiding conformational state preferences of Solute Carrier Protein 35F2
+# Guiding conformational state preferences of Solute Carrier Protein 35F2
 to discover differential state-specific functions with AlphaFold
 
 
