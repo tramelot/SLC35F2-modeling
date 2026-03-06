@@ -1,0 +1,85 @@
+2023-10-31 16:12:42,821 Unable to initialize backend 'rocm': NOT_FOUND: Could not find registered platform with name: "rocm". Available platform names are: CUDA
+2023-10-31 16:12:42,823 Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2023-10-31 16:12:44,791 Running on GPU
+2023-10-31 16:12:44,887 Found 5 citations for tools or databases
+2023-10-31 16:12:44,887 Query 1/1: AF2288292296G217220A_a5277 (length 374)
+2023-10-31 16:12:47,296 Setting max_seq=16, max_extra_seq=32
+2023-10-31 16:13:39,468 alphafold2_ptm_model_1_seed_000 recycle=0 pLDDT=66 pTM=0.626
+2023-10-31 16:13:54,691 alphafold2_ptm_model_1_seed_000 recycle=1 pLDDT=63.4 pTM=0.597 tol=5.31
+2023-10-31 16:14:10,184 alphafold2_ptm_model_1_seed_000 recycle=2 pLDDT=66.9 pTM=0.65 tol=3.77
+2023-10-31 16:14:25,999 alphafold2_ptm_model_1_seed_000 recycle=3 pLDDT=62.3 pTM=0.606 tol=3.96
+2023-10-31 16:14:42,051 alphafold2_ptm_model_1_seed_000 recycle=4 pLDDT=64.5 pTM=0.643 tol=1.33
+2023-10-31 16:14:57,941 alphafold2_ptm_model_1_seed_000 recycle=5 pLDDT=63.2 pTM=0.624 tol=1.32
+2023-10-31 16:15:13,667 alphafold2_ptm_model_1_seed_000 recycle=6 pLDDT=59.5 pTM=0.584 tol=1.97
+2023-10-31 16:15:29,358 alphafold2_ptm_model_1_seed_000 recycle=7 pLDDT=63.1 pTM=0.622 tol=1.9
+2023-10-31 16:15:45,107 alphafold2_ptm_model_1_seed_000 recycle=8 pLDDT=63.6 pTM=0.618 tol=1.7
+2023-10-31 16:16:00,924 alphafold2_ptm_model_1_seed_000 recycle=9 pLDDT=64.2 pTM=0.611 tol=4.29
+2023-10-31 16:16:16,744 alphafold2_ptm_model_1_seed_000 recycle=10 pLDDT=65 pTM=0.625 tol=2.68
+2023-10-31 16:16:32,526 alphafold2_ptm_model_1_seed_000 recycle=11 pLDDT=66.2 pTM=0.652 tol=1.64
+2023-10-31 16:16:48,279 alphafold2_ptm_model_1_seed_000 recycle=12 pLDDT=66.4 pTM=0.658 tol=1.44
+2023-10-31 16:16:48,280 alphafold2_ptm_model_1_seed_000 took 225.9s (12 recycles)
+2023-10-31 16:17:04,407 alphafold2_ptm_model_2_seed_000 recycle=0 pLDDT=59.5 pTM=0.568
+2023-10-31 16:17:20,181 alphafold2_ptm_model_2_seed_000 recycle=1 pLDDT=69.3 pTM=0.678 tol=4.7
+2023-10-31 16:17:35,984 alphafold2_ptm_model_2_seed_000 recycle=2 pLDDT=69.8 pTM=0.657 tol=1.81
+2023-10-31 16:17:51,800 alphafold2_ptm_model_2_seed_000 recycle=3 pLDDT=64.9 pTM=0.602 tol=2.36
+2023-10-31 16:18:07,600 alphafold2_ptm_model_2_seed_000 recycle=4 pLDDT=67 pTM=0.646 tol=1.47
+2023-10-31 16:18:23,387 alphafold2_ptm_model_2_seed_000 recycle=5 pLDDT=68.5 pTM=0.649 tol=0.666
+2023-10-31 16:18:39,171 alphafold2_ptm_model_2_seed_000 recycle=6 pLDDT=67.9 pTM=0.651 tol=0.984
+2023-10-31 16:18:54,954 alphafold2_ptm_model_2_seed_000 recycle=7 pLDDT=67.5 pTM=0.638 tol=0.555
+2023-10-31 16:19:10,737 alphafold2_ptm_model_2_seed_000 recycle=8 pLDDT=70.1 pTM=0.666 tol=0.654
+2023-10-31 16:19:26,520 alphafold2_ptm_model_2_seed_000 recycle=9 pLDDT=69.7 pTM=0.654 tol=0.91
+2023-10-31 16:19:42,307 alphafold2_ptm_model_2_seed_000 recycle=10 pLDDT=70.2 pTM=0.665 tol=0.882
+2023-10-31 16:19:58,093 alphafold2_ptm_model_2_seed_000 recycle=11 pLDDT=66.3 pTM=0.623 tol=1.15
+2023-10-31 16:20:13,876 alphafold2_ptm_model_2_seed_000 recycle=12 pLDDT=64.7 pTM=0.614 tol=0.876
+2023-10-31 16:20:13,878 alphafold2_ptm_model_2_seed_000 took 205.2s (12 recycles)
+2023-10-31 16:20:30,015 alphafold2_ptm_model_3_seed_000 recycle=0 pLDDT=41.2 pTM=0.329
+2023-10-31 16:20:45,794 alphafold2_ptm_model_3_seed_000 recycle=1 pLDDT=64.8 pTM=0.599 tol=6.54
+2023-10-31 16:21:01,586 alphafold2_ptm_model_3_seed_000 recycle=2 pLDDT=72.7 pTM=0.694 tol=4.52
+2023-10-31 16:21:17,375 alphafold2_ptm_model_3_seed_000 recycle=3 pLDDT=73.2 pTM=0.695 tol=2.67
+2023-10-31 16:21:33,159 alphafold2_ptm_model_3_seed_000 recycle=4 pLDDT=74.1 pTM=0.702 tol=1.19
+2023-10-31 16:21:48,948 alphafold2_ptm_model_3_seed_000 recycle=5 pLDDT=74.2 pTM=0.709 tol=1.46
+2023-10-31 16:22:04,751 alphafold2_ptm_model_3_seed_000 recycle=6 pLDDT=73.8 pTM=0.727 tol=1.11
+2023-10-31 16:22:20,548 alphafold2_ptm_model_3_seed_000 recycle=7 pLDDT=74.1 pTM=0.705 tol=1.05
+2023-10-31 16:22:36,352 alphafold2_ptm_model_3_seed_000 recycle=8 pLDDT=75.8 pTM=0.719 tol=1.51
+2023-10-31 16:22:52,162 alphafold2_ptm_model_3_seed_000 recycle=9 pLDDT=75.3 pTM=0.714 tol=1.33
+2023-10-31 16:23:07,970 alphafold2_ptm_model_3_seed_000 recycle=10 pLDDT=74.4 pTM=0.705 tol=1.19
+2023-10-31 16:23:23,771 alphafold2_ptm_model_3_seed_000 recycle=11 pLDDT=74.9 pTM=0.708 tol=1.35
+2023-10-31 16:23:39,573 alphafold2_ptm_model_3_seed_000 recycle=12 pLDDT=75.5 pTM=0.711 tol=2.78
+2023-10-31 16:23:39,575 alphafold2_ptm_model_3_seed_000 took 205.3s (12 recycles)
+2023-10-31 16:23:55,748 alphafold2_ptm_model_4_seed_000 recycle=0 pLDDT=66.6 pTM=0.648
+2023-10-31 16:24:11,544 alphafold2_ptm_model_4_seed_000 recycle=1 pLDDT=65.6 pTM=0.636 tol=4.63
+2023-10-31 16:24:27,362 alphafold2_ptm_model_4_seed_000 recycle=2 pLDDT=69.9 pTM=0.674 tol=1.17
+2023-10-31 16:24:43,168 alphafold2_ptm_model_4_seed_000 recycle=3 pLDDT=68.8 pTM=0.675 tol=2.22
+2023-10-31 16:24:58,981 alphafold2_ptm_model_4_seed_000 recycle=4 pLDDT=69.2 pTM=0.675 tol=0.858
+2023-10-31 16:25:14,797 alphafold2_ptm_model_4_seed_000 recycle=5 pLDDT=68.8 pTM=0.664 tol=1.79
+2023-10-31 16:25:30,613 alphafold2_ptm_model_4_seed_000 recycle=6 pLDDT=69.4 pTM=0.678 tol=0.819
+2023-10-31 16:25:46,419 alphafold2_ptm_model_4_seed_000 recycle=7 pLDDT=69.7 pTM=0.677 tol=1.06
+2023-10-31 16:26:02,237 alphafold2_ptm_model_4_seed_000 recycle=8 pLDDT=70.9 pTM=0.684 tol=1.16
+2023-10-31 16:26:18,041 alphafold2_ptm_model_4_seed_000 recycle=9 pLDDT=70.7 pTM=0.681 tol=0.898
+2023-10-31 16:26:33,842 alphafold2_ptm_model_4_seed_000 recycle=10 pLDDT=71.1 pTM=0.692 tol=0.875
+2023-10-31 16:26:49,646 alphafold2_ptm_model_4_seed_000 recycle=11 pLDDT=71.2 pTM=0.694 tol=2.03
+2023-10-31 16:27:05,438 alphafold2_ptm_model_4_seed_000 recycle=12 pLDDT=70.2 pTM=0.684 tol=1.71
+2023-10-31 16:27:05,440 alphafold2_ptm_model_4_seed_000 took 205.5s (12 recycles)
+2023-10-31 16:27:21,593 alphafold2_ptm_model_5_seed_000 recycle=0 pLDDT=71.4 pTM=0.706
+2023-10-31 16:27:37,377 alphafold2_ptm_model_5_seed_000 recycle=1 pLDDT=69.1 pTM=0.683 tol=2.64
+2023-10-31 16:27:53,166 alphafold2_ptm_model_5_seed_000 recycle=2 pLDDT=71.4 pTM=0.712 tol=1.91
+2023-10-31 16:28:08,966 alphafold2_ptm_model_5_seed_000 recycle=3 pLDDT=70.6 pTM=0.7 tol=0.788
+2023-10-31 16:28:24,774 alphafold2_ptm_model_5_seed_000 recycle=4 pLDDT=71.8 pTM=0.708 tol=1.29
+2023-10-31 16:28:40,574 alphafold2_ptm_model_5_seed_000 recycle=5 pLDDT=71.8 pTM=0.7 tol=1.82
+2023-10-31 16:28:56,382 alphafold2_ptm_model_5_seed_000 recycle=6 pLDDT=72.7 pTM=0.713 tol=1.5
+2023-10-31 16:29:12,182 alphafold2_ptm_model_5_seed_000 recycle=7 pLDDT=72.6 pTM=0.703 tol=1.58
+2023-10-31 16:29:27,980 alphafold2_ptm_model_5_seed_000 recycle=8 pLDDT=72.9 pTM=0.707 tol=0.747
+2023-10-31 16:29:43,790 alphafold2_ptm_model_5_seed_000 recycle=9 pLDDT=73.9 pTM=0.72 tol=1.78
+2023-10-31 16:29:59,586 alphafold2_ptm_model_5_seed_000 recycle=10 pLDDT=72.9 pTM=0.709 tol=2.42
+2023-10-31 16:30:15,388 alphafold2_ptm_model_5_seed_000 recycle=11 pLDDT=73.4 pTM=0.716 tol=1.22
+2023-10-31 16:30:31,193 alphafold2_ptm_model_5_seed_000 recycle=12 pLDDT=71.9 pTM=0.703 tol=1.56
+2023-10-31 16:30:31,195 alphafold2_ptm_model_5_seed_000 took 205.4s (12 recycles)
+2023-10-31 16:30:31,553 reranking models by 'plddt' metric
+2023-10-31 16:30:32,247 Warning: importing 'simtk.openmm' is deprecated.  Import 'openmm' instead.
+2023-10-31 16:32:16,108 Relaxation took 104.6s
+2023-10-31 16:32:16,109 rank_001_alphafold2_ptm_model_3_seed_000 pLDDT=75.5 pTM=0.711
+2023-10-31 16:32:16,110 rank_002_alphafold2_ptm_model_5_seed_000 pLDDT=71.9 pTM=0.703
+2023-10-31 16:32:16,110 rank_003_alphafold2_ptm_model_4_seed_000 pLDDT=70.2 pTM=0.684
+2023-10-31 16:32:16,111 rank_004_alphafold2_ptm_model_1_seed_000 pLDDT=66.4 pTM=0.658
+2023-10-31 16:32:16,111 rank_005_alphafold2_ptm_model_2_seed_000 pLDDT=64.7 pTM=0.614
+2023-10-31 16:32:17,911 Done
