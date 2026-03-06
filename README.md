@@ -1,134 +1,118 @@
-# SLC35F2 Modeling – AlphaFold-Guided Conformational Bias Design
+# SLC35F2-modeling
 
-Manuscript: Submitted to Proceedings of the National Academy of Sciences (PNAS)
+This repository archives modeling data for the following manuscript:
 
-Repository: RPIBioinformatics / SLC35F2-modeling
+**Guiding conformational state preferences of Solute Carrier Protein 35F2  
+to discover differential state-specific functions with AlphaFold**
 
----------------------------------------------------------------------
+**G.V.T. Swapna<sup>1</sup>, Anindita Sarangi<sup>1</sup>, Roland Felkner<sup>1</sup>,  
+Gaetano T. Montelione<sup>2*</sup>, Monica J. Roth<sup>1*</sup>**
 
-This repository contains structural models and supporting data
-associated with the manuscript:
+<sup>1</sup>Department of Pharmacology, Robert Wood Johnson Medical School,  
+Rutgers, The State University of New Jersey, Piscataway, NJ 08854, USA  
 
-Guiding conformational state preferences of Solute Carrier Protein 35F2
-to discover differential state-specific functions with AlphaFold
+<sup>2</sup>Department of Chemistry and Chemical Biology, Center for Biotechnology  
+and Interdisciplinary Studies, Rensselaer Polytechnic Institute, Troy, NY 12180, USA  
 
+Submitted to **Proceedings of the National Academy of Sciences (PNAS)**
 
-Dataset DOI: https://doi.org/10.xxxx/zenodo.xxxxxx
-
-This repository contains structural models and supporting data associated with the manuscript:
-
-# Guiding conformational state preferences of Solute Carrier Protein 35F2
-to discover differential state-specific functions with AlphaFold
-
-
-AUTHORS
-
-G.V.T. Swapna1
-Anindita Sarangi1
-Roland Felkner1
-Gaetano T. Montelione2*
-Monica J. Roth1*
-
-1 Department of Pharmacology
-  Robert Wood Johnson Medical School
-  Rutgers, The State University of New Jersey
-  Piscataway NJ 08854, USA
-
-2 Department of Chemistry and Chemical Biology
-  Center for Biotechnology and Interdisciplinary Sciences
-  Rensselaer Polytechnic Institute
-  Troy, NY 12180, USA
+Corresponding authors  
+Monica J. Roth – roth@rwjms.rutgers.edu  
+Gaetano T. Montelione – monteg3@rpi.edu
 
 
-CORRESPONDING AUTHORS
+---
 
-Monica J. Roth
-Email: roth@rwjms.rutgers.edu
-ORCID: 0000-0002-2219-0402
+## 📁 Available Data
 
-Gaetano T. Montelione
-Email: monteg3@rpi.edu
-ORCID: 0000-0002-9440-3059
+This repository contains AlphaFold modeling data used to analyze
+alternative conformational states of the **SLC35F2 transporter**.
 
+### Figure Modeling Data
 
-OVERVIEW
+`SLC35F2-Fig2-AFsample2`
 
-Deep learning methods can successfully model alternative conformational
-states of integral membrane proteins but remain challenging for predicting
-how mutations alter conformational distributions.
-
-This study focuses on SLC35F2, a human solute carrier protein that functions as:
-
-  • a transporter of queuine and anticancer drugs such as YM155
-  • a receptor for gammaretroviral entry
-
-Using AlphaFold-based modeling, clusters of mutations were designed to bias
-the conformational equilibrium of SLC35F2 toward either outward-facing or
-inward-facing structural states.
-
-Experimental validation demonstrated that:
-
-  • mutant proteins maintain the same subcellular localization as wild-type
-    SLC35F2
-
-  • mutants lose the ability to transport the drug YM155
-
-  • viral entry by gammaretroviruses bearing the FeLV Env A5 isolate occurs
-    only in mutants biased toward the outward-facing conformation
-
-These results demonstrate that AlphaFold modeling can guide mutational design
-to bias conformational state preferences, enabling discovery of state-specific
-functional roles of solute carrier transporter proteins.
-
-
-REPOSITORY CONTENTS
-
-SLC35F2-Fig2-AFsample2/
-
-AlphaFold sampling models used in the structural analysis presented in
-Figure 2 of the manuscript.
+AlphaFold sampling models used in the structural analysis presented in  
+**Figure 4 of the manuscript** and associated analysis from **Supplementary Table S1**.
 
 These models illustrate alternative predicted conformational states of
 SLC35F2 and were used to guide identification of mutation clusters that
-bias structural state preferences.
+bias conformational state preferences.
 
 
-SLC35F2-Supp-Table/
+### Supplemental Tables
 
-Supplementary tables referenced in the manuscript. These tables summarize
-structural modeling results and related analysis supporting the conclusions
-of the study.
+`SLC35F2-Supp-Table`
 
-
-SOFTWARE AND METHODS
-
-Structural models were generated using AlphaFold-based modeling approaches.
-
-Visualization and structural analysis were performed using standard
-structural bioinformatics tools including:
-
-  • AlphaFold / AlphaFold sampling
-  • PyMOL
-  • structural comparison tools
+- **Supplementary Table S1**: Mutations predicted to favor inward-facing
+  conformations based on regions **“a”, “b”, or “c”** defined in Figure 1A
+  of the manuscript.
 
 
-ASSOCIATED MANUSCRIPT
+---
 
-Swapna G.V.T., Sarangi A., Felkner R., Montelione G.T., Roth M.J.
+## 🧾 Abstract
 
-Guiding conformational state preferences of Solute Carrier Protein 35F2
-to discover differential state-specific functions with AlphaFold
+Deep learning methods often successfully model alternative conformational
+states of integral membrane proteins but are challenged in predicting how
+mutations impact conformational distributions.
 
-Submitted to the Proceedings of the National Academy of Sciences (PNAS).
+Solute carrier proteins (SLCs) represent one of the largest classes of
+integral membrane proteins, with more than 400 members in the human genome.
+
+The SLC35F2 protein serves as a transporter of **queuine** and anticancer
+therapeutic drugs such as **YM155**, and also functions as a receptor for
+gammaretroviral isolates.
+
+Using AlphaFold-based modeling, clusters of mutations were designed to bias
+structures toward either **outward-facing** or **inward-facing**
+conformations.
+
+Experimental studies demonstrated that these mutant proteins maintain the
+same subcellular localization as wild-type SLC35F2 but lose the ability to
+transport YM155. Remarkably, viral entry by gammaretroviruses bearing the
+**FeLV Env A5 isolate** was limited to mutants biased toward the
+outward-facing conformation.
+
+These results demonstrate how AlphaFold modeling can guide the design of
+mutational clusters that bias conformational state preferences and reveal
+distinct state-specific functions of SLC-family transporter proteins.
 
 
-LICENSE
+---
+
+## ⚙️ Software Versions
+
+Structural models and analysis used the following tools:
+
+- **AlphaFold2**: v2.3.0 / AlphaFold sampling
+- **ESMFold**: as implemented via Hugging Face / Colab
+- **Python**: v3.8+
+- **Other tools**: Biopython, TM-score, PyMOL
+
+
+---
+
+## 📚 Associated Manuscript
+
+Swapna GVT, Sarangi A, Felkner R, Montelione GT, Roth MJ.
+
+*Guiding conformational state preferences of Solute Carrier Protein
+SLC35F2 to discover differential state-specific functions with AlphaFold.*
+
+Submitted to **Proceedings of the National Academy of Sciences (PNAS)**.
+
+
+---
+
+## 📄 License
 
 This repository is provided for academic research use.
 
 
-CITATION
+---
+
+## 📖 Citation
 
 If you use these models or data, please cite the associated publication
 once available.
-
