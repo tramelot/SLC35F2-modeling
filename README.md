@@ -1,4 +1,6 @@
-# SLC35F2-modeling
+# Mutant SLC35F2 modeling
+
+https://doi.org/10.5281/zenodo.18895865
 
 This repository archives modeling data for the following manuscript:
 
